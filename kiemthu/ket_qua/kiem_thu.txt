@@ -1,0 +1,58 @@
+KẾT QUẢ KIỂM THỬ: 57/57 phép thử đạt
+[ĐẠT] Nghiệm | Chia đôi | f(x) = x^3 - x - 1, [1, 2], eps = 1e-06 | kết quả = 1.32471752167 | tham chiếu = 1.32471795724 | sai số = 4.36e-07 (ngưỡng 1e-06) | n = 20
+[ĐẠT] Nghiệm | Lặp | f(x) = x^3 - x - 1, [1, 2], eps = 1e-06, phi = (x+1)^(1/3) | kết quả = 1.32471824545 | tham chiếu = 1.32471795724 | sai số = 2.88e-07 (ngưỡng 1e-06) | n = 8, q = 0.21
+[ĐẠT] Nghiệm | Newton | f(x) = x^3 - x - 1, [1, 2], eps = 1e-06 | kết quả = 1.32471795724 | tham chiếu = 1.32471795724 | sai số = 0 (ngưỡng 1e-06) | n = 6, x0 = 2
+[ĐẠT] Nghiệm | Chia đôi | f(x) = x - sin(x) - 0.25, [1, 2], eps = 1e-06 | kết quả = 1.17122936249 | tham chiếu = 1.1712296525 | sai số = 2.9e-07 (ngưỡng 1e-06) | n = 20
+[ĐẠT] Nghiệm | Lặp | f(x) = x - sin(x) - 0.25, [1, 2], eps = 1e-06, phi = sin(x) + 0.25 | kết quả = 1.17122995991 | tham chiếu = 1.1712296525 | sai số = 3.07e-07 (ngưỡng 1e-06) | n = 14, q = 0.54
+[ĐẠT] Nghiệm | Newton | f(x) = x - sin(x) - 0.25, [1, 2], eps = 1e-06 | kết quả = 1.1712296525 | tham chiếu = 1.1712296525 | sai số = 1.31e-13 (ngưỡng 1e-06) | n = 5, x0 = 2
+[ĐẠT] Nghiệm | Chia đôi | f(x) = exp(-x) - x, [0.5, 1], eps = 1e-06 | kết quả = 0.567143440247 | tham chiếu = 0.56714329041 | sai số = 1.5e-07 (ngưỡng 1e-06) | n = 19
+[ĐẠT] Nghiệm | Lặp | f(x) = exp(-x) - x, [0.5, 1], eps = 1e-06, phi = exp(-x) | kết quả = 0.567143501501 | tham chiếu = 0.56714329041 | sai số = 2.11e-07 (ngưỡng 1e-06) | n = 24, q = 0.607
+[ĐẠT] Nghiệm | Newton | f(x) = exp(-x) - x, [0.5, 1], eps = 1e-06 | kết quả = 0.56714329041 | tham chiếu = 0.56714329041 | sai số = 2.22e-15 (ngưỡng 1e-06) | n = 3, x0 = 0.5
+[ĐẠT] Nghiệm | Lặp (phi tự tạo) | phi(x) = x - (x^3 - x - 1)/(11) | kết quả = 1.32471819732 | tham chiếu = 1.32471795724 | sai số = 2.4e-07 (ngưỡng 1e-06) | n = 27, q = 0.818
+[ĐẠT] Nghiệm | Chia đôi - dữ liệu sai | f(x) = x^2 + 1 trên [-1, 1] (không đổi dấu) | kết quả = 1 | tham chiếu = 1 | sai số = 0 (ngưỡng 0) | Báo lỗi: f(a) = 2 và f(b) = 2 cùng dấu nên [a, b] không phải khoảng phân ly nghiệm.
+[ĐẠT] Nội suy | Newton - giá trị P(x*) | y = x^3 + x + 1, x = [0 1 2 3], x* = 1.5 | kết quả = 5.875 | tham chiếu = 5.875 | sai số = 0 (ngưỡng 1e-09) | so với polyfit + polyval
+[ĐẠT] Nội suy | Newton - hệ số đa thức | y = x^3 + x + 1, x = [0 1 2 3], x* = 1.5 | kết quả = 1.1990408666e-14 | tham chiếu = 0 | sai số = 1.2e-14 (ngưỡng 1e-08) | max |hệ số - hệ số polyfit|
+[ĐẠT] Nội suy | Lagrange - giá trị P(x*) | y = x^3 + x + 1, x = [0 1 2 3], x* = 1.5 | kết quả = 5.875 | tham chiếu = 5.875 | sai số = 0 (ngưỡng 1e-09) | so với polyfit + polyval
+[ĐẠT] Nội suy | Lagrange - hệ số đa thức | y = x^3 + x + 1, x = [0 1 2 3], x* = 1.5 | kết quả = 1.28785870857e-14 | tham chiếu = 0 | sai số = 1.29e-14 (ngưỡng 1e-08) | max |hệ số - hệ số polyfit|
+[ĐẠT] Nội suy | Newton - giá trị P(x*) | y = sin(x), x = [0.1 0.2 0.3 0.4], x* = 0.14 | kết quả = 0.139544053976 | tham chiếu = 0.139544053976 | sai số = 2.78e-17 (ngưỡng 1e-09) | so với polyfit + polyval
+[ĐẠT] Nội suy | Newton - hệ số đa thức | y = sin(x), x = [0.1 0.2 0.3 0.4], x* = 0.14 | kết quả = 2.2454260673e-14 | tham chiếu = 0 | sai số = 2.25e-14 (ngưỡng 1e-08) | max |hệ số - hệ số polyfit|
+[ĐẠT] Nội suy | Lagrange - giá trị P(x*) | y = sin(x), x = [0.1 0.2 0.3 0.4], x* = 0.14 | kết quả = 0.139544053976 | tham chiếu = 0.139544053976 | sai số = 2.78e-17 (ngưỡng 1e-09) | so với polyfit + polyval
+[ĐẠT] Nội suy | Lagrange - hệ số đa thức | y = sin(x), x = [0.1 0.2 0.3 0.4], x* = 0.14 | kết quả = 3.06699110553e-14 | tham chiếu = 0 | sai số = 3.07e-14 (ngưỡng 1e-08) | max |hệ số - hệ số polyfit|
+[ĐẠT] Nội suy | Newton - giá trị P(x*) | y = ln(x), mốc không cách đều, x = [1 2 4 5 7], x* = 3 | kết quả = 1.10870329424 | tham chiếu = 1.10870329424 | sai số = 8.88e-16 (ngưỡng 1e-09) | so với polyfit + polyval
+[ĐẠT] Nội suy | Newton - hệ số đa thức | y = ln(x), mốc không cách đều, x = [1 2 4 5 7], x* = 3 | kết quả = 1.33226762955e-15 | tham chiếu = 0 | sai số = 1.33e-15 (ngưỡng 1e-08) | max |hệ số - hệ số polyfit|
+[ĐẠT] Nội suy | Lagrange - giá trị P(x*) | y = ln(x), mốc không cách đều, x = [1 2 4 5 7], x* = 3 | kết quả = 1.10870329424 | tham chiếu = 1.10870329424 | sai số = 8.88e-16 (ngưỡng 1e-09) | so với polyfit + polyval
+[ĐẠT] Nội suy | Lagrange - hệ số đa thức | y = ln(x), mốc không cách đều, x = [1 2 4 5 7], x* = 3 | kết quả = 2.6645352591e-15 | tham chiếu = 0 | sai số = 2.66e-15 (ngưỡng 1e-08) | max |hệ số - hệ số polyfit|
+[ĐẠT] Nội suy | Newton - dữ liệu sai | hai mốc trùng nhau x = [1 1 2] | kết quả = 1 | tham chiếu = 1 | sai số = 0 (ngưỡng 0) | Báo lỗi: Các mốc nội suy x_i phải khác nhau.
+[ĐẠT] Hồi quy | Tuyến tính y = a + b*x - hệ số a | x = [1 2 3 4 5 6 7 8 9], y = [1 1.5 2 3 4 5 8 10 13] | kết quả = -2.01388888889 | tham chiếu = -2.01388888889 | sai số = 3.11e-15 (ngưỡng 2.01e-09) | R^2 = 0.914361; tham chiếu polyfit
+[ĐẠT] Hồi quy | Tuyến tính y = a + b*x - hệ số b | x = [1 2 3 4 5 6 7 8 9], y = [1 1.5 2 3 4 5 8 10 13] | kết quả = 1.45833333333 | tham chiếu = 1.45833333333 | sai số = 2.22e-16 (ngưỡng 1.46e-09) | tham chiếu polyfit
+[ĐẠT] Hồi quy | Hàm mũ y = a*b^x - hệ số a | x = [1 2 3 4 5 6 7 8 9], y = [1 1.5 2 3 4 5 8 10 13] | kết quả = 0.775692150689 | tham chiếu = 0.775692150689 | sai số = 6.66e-16 (ngưỡng 1e-09) | R^2 = 0.989737; tham chiếu polyfit
+[ĐẠT] Hồi quy | Hàm mũ y = a*b^x - hệ số b | x = [1 2 3 4 5 6 7 8 9], y = [1 1.5 2 3 4 5 8 10 13] | kết quả = 1.37792148782 | tham chiếu = 1.37792148782 | sai số = 0 (ngưỡng 1.38e-09) | tham chiếu polyfit
+[ĐẠT] Hồi quy | Mũ e y = a*e^(b*x) - hệ số a | x = [1 2 3 4 5 6 7 8 9], y = [1 1.5 2 3 4 5 8 10 13] | kết quả = 0.775692150689 | tham chiếu = 0.775692150689 | sai số = 6.66e-16 (ngưỡng 1e-09) | R^2 = 0.989737; tham chiếu polyfit
+[ĐẠT] Hồi quy | Mũ e y = a*e^(b*x) - hệ số b | x = [1 2 3 4 5 6 7 8 9], y = [1 1.5 2 3 4 5 8 10 13] | kết quả = 0.320576195508 | tham chiếu = 0.320576195508 | sai số = 0 (ngưỡng 1e-09) | tham chiếu polyfit
+[ĐẠT] Hồi quy | Lũy thừa y = a*x^b - hệ số a | x = [2.5 3.5 5 6 7.5 10 12.5 15 17.5 20], y = [13 11 8.5 8.2 7 6.2 5.2 4.8 4.6 4.3] | kết quả = 21.1458339855 | tham chiếu = 21.1458339855 | sai số = 9.24e-14 (ngưỡng 2.11e-08) | R^2 = 0.995655; tham chiếu polyfit
+[ĐẠT] Hồi quy | Lũy thừa y = a*x^b - hệ số b | x = [2.5 3.5 5 6 7.5 10 12.5 15 17.5 20], y = [13 11 8.5 8.2 7 6.2 5.2 4.8 4.6 4.3] | kết quả = -0.540289579059 | tham chiếu = -0.540289579059 | sai số = 1.89e-15 (ngưỡng 1e-09) | tham chiếu polyfit
+[ĐẠT] Hồi quy | Logarit y = a + b*ln(x) - hệ số a | x = [2.5 3.5 5 6 7.5 10 12.5 15 17.5 20], y = [13 11 8.5 8.2 7 6.2 5.2 4.8 4.6 4.3] | kết quả = 15.8403291326 | tham chiếu = 15.8403291326 | sai số = 1.42e-14 (ngưỡng 1.58e-08) | R^2 = 0.963465; tham chiếu polyfit
+[ĐẠT] Hồi quy | Logarit y = a + b*ln(x) - hệ số b | x = [2.5 3.5 5 6 7.5 10 12.5 15 17.5 20], y = [13 11 8.5 8.2 7 6.2 5.2 4.8 4.6 4.3] | kết quả = -4.08033987775 | tham chiếu = -4.08033987775 | sai số = 4.44e-15 (ngưỡng 4.08e-09) | tham chiếu polyfit
+[ĐẠT] Hồi quy | Tuyến tính - R^2 | dữ liệu x1, y1 | kết quả = 0.914361066879 | tham chiếu = 0.914361066879 | sai số = 0 (ngưỡng 1e-12) | R^2 = bình phương hệ số tương quan (corrcoef)
+[ĐẠT] Hồi quy | Mũ e - dữ liệu sai | có y <= 0 (không lấy được ln y) | kết quả = 1 | tham chiếu = 1 | sai số = 0 (ngưỡng 0) | Báo lỗi: Hồi quy mũ e cần mọi y > 0 (phải lấy ln y).
+[ĐẠT] Đạo hàm | Xấp xỉ tiến O(h) - bậc hội tụ | f(x) = e^x, x0 = 1, h = [0.1 0.05 0.025], sai số = [0.141 0.0691 0.0343] | kết quả = 1.01822240992 | tham chiếu = 1 | sai số = 0.0182 (ngưỡng 0.3) | bậc quan sát = log2(e(h)/e(h/2))
+[ĐẠT] Đạo hàm | Xấp xỉ tiến O(h^2) - bậc hội tụ | f(x) = e^x, x0 = 1, h = [0.1 0.05 0.025], sai số = [0.00977 0.00235 0.000577] | kết quả = 2.04104292447 | tham chiếu = 2 | sai số = 0.041 (ngưỡng 0.3) | bậc quan sát = log2(e(h)/e(h/2))
+[ĐẠT] Đạo hàm | Xấp xỉ lùi O(h) - bậc hội tụ | f(x) = e^x, x0 = 1, h = [0.1 0.05 0.025], sai số = [0.131 0.0668 0.0337] | kết quả = 0.98215328083 | tham chiếu = 1 | sai số = 0.0178 (ngưỡng 0.3) | bậc quan sát = log2(e(h)/e(h/2))
+[ĐẠT] Đạo hàm | Xấp xỉ lùi O(h^2) - bậc hội tụ | f(x) = e^x, x0 = 1, h = [0.1 0.05 0.025], sai số = [0.00841 0.00218 0.000556] | kết quả = 1.95988689133 | tham chiếu = 2 | sai số = 0.0401 (ngưỡng 0.3) | bậc quan sát = log2(e(h)/e(h/2))
+[ĐẠT] Đạo hàm | Xấp xỉ trung tâm O(h^2) - bậc hội tụ | f(x) = e^x, x0 = 1, h = [0.1 0.05 0.025], sai số = [0.00453 0.00113 0.000283] | kết quả = 2.00033812737 | tham chiếu = 2 | sai số = 0.000338 (ngưỡng 0.3) | bậc quan sát = log2(e(h)/e(h/2))
+[ĐẠT] Đạo hàm | Xấp xỉ trung tâm O(h^4) - bậc hội tụ | f(x) = e^x, x0 = 1, h = [0.1 0.05 0.025], sai số = [9.07e-06 5.66e-07 3.54e-08] | kết quả = 4.00080508712 | tham chiếu = 4 | sai số = 0.000805 (ngưỡng 0.3) | bậc quan sát = log2(e(h)/e(h/2))
+[ĐẠT] Đạo hàm | Dữ liệu x, y - trung tâm O(h^2) | x = 0:0.1:0.5, y = e^x, x0 = 0.2 | kết quả = 1.2234394475 | tham chiếu = 1.2234394475 | sai số = 4.44e-16 (ngưỡng 1e-12) | trùng với công thức từ hàm số cùng h = 0.1
+[ĐẠT] Đạo hàm | Dữ liệu x, y - mọi mốc trong | x = 0:0.1:0.5, y = e^x | kết quả = 8.881784197e-16 | tham chiếu = 0 | sai số = 8.88e-16 (ngưỡng 1e-12) | so với gradient của MATLAB
+[ĐẠT] Đạo hàm | Dữ liệu x, y - tiến - dữ liệu sai | x0 là mốc cuối (không có mốc phía sau) | kết quả = 1 | tham chiếu = 1 | sai số = 0 (ngưỡng 0) | Báo lỗi: Xấp xỉ tiến O(h) cần mốc x_(i+1) phía sau x0.
+[ĐẠT] Tích phân | Hình thang - so với integral | sin(x) trên [0, pi], N = 6 | kết quả = 1.95409723331 | tham chiếu = 2 | sai số = 0.0459 (ngưỡng 0.0718) | ngưỡng = cận sai số lý thuyết (b-a)h^2 M2/12
+[ĐẠT] Tích phân | Hình thang - bậc hội tụ | sin(x) trên [0, pi], N = [6 12 24], sai số = [0.0459 0.0114 0.00286] | kết quả = 2.00310402623 | tham chiếu = 2 | sai số = 0.0031 (ngưỡng 0.3) | bậc quan sát = log2(e(N)/e(2N))
+[ĐẠT] Tích phân | Simpson 1/3 - so với integral | sin(x) trên [0, pi], N = 6 | kết quả = 2.00086318967 | tham chiếu = 2 | sai số = 0.000863 (ngưỡng 0.00131) | ngưỡng = cận sai số lý thuyết (b-a)h^4 M4/180
+[ĐẠT] Tích phân | Simpson 1/3 - bậc hội tụ | sin(x) trên [0, pi], N = [6 12 24], sai số = [0.000863 5.26e-05 3.27e-06] | kết quả = 4.02236931606 | tham chiếu = 4 | sai số = 0.0224 (ngưỡng 0.3) | bậc quan sát = log2(e(N)/e(2N))
+[ĐẠT] Tích phân | Simpson 3/8 - so với integral | sin(x) trên [0, pi], N = 6 | kết quả = 2.00200984663 | tham chiếu = 2 | sai số = 0.00201 (ngưỡng 0.00295) | ngưỡng = cận sai số lý thuyết (b-a)h^4 M4/80
+[ĐẠT] Tích phân | Simpson 3/8 - bậc hội tụ | sin(x) trên [0, pi], N = [6 12 24], sai số = [0.00201 0.000119 7.37e-06] | kết quả = 4.04559899154 | tham chiếu = 4 | sai số = 0.0456 (ngưỡng 0.3) | bậc quan sát = log2(e(N)/e(2N))
+[ĐẠT] Tích phân | Hình thang từ dữ liệu x, y | x = 0:0.25:1.5, y = e^x | kết quả = 3.49980400627 | tham chiếu = 3.49980400627 | sai số = 0 (ngưỡng 1e-12) | so với trapz của MATLAB
+[ĐẠT] Tích phân | Hình thang - mốc không cách đều | x = [0 0.2 0.5 0.6 1], y = x^2 | kết quả = 0.35 | tham chiếu = 0.35 | sai số = 5.55e-17 (ngưỡng 1e-12) | so với trapz của MATLAB
+[ĐẠT] Tích phân | Simpson 1/3 từ dữ liệu x, y | x = 0:0.25:1.5, y = e^x | kết quả = 3.48176406931 | tham chiếu = 3.48176406931 | sai số = 0 (ngưỡng 1e-12) | trùng với cách nhập hàm số
+[ĐẠT] Tích phân | Hình thang (Lab 7) | x^3*sin(x) trên [0, 1], N = 10 | kết quả = 0.179651576891 | tham chiếu = 0.179651576891 | sai số = 4.94e-13 (ngưỡng 1e-11) | đối chiếu kết quả Lab 7
+[ĐẠT] Tích phân | Simpson 1/3 - dữ liệu sai | N = 5 (lẻ) | kết quả = 1 | tham chiếu = 1 | sai số = 0 (ngưỡng 0) | Báo lỗi: Simpson 1/3 cần số đoạn N chẵn (hiện N = 5).
+[ĐẠT] Tích phân | Simpson 3/8 - dữ liệu sai | N = 4 (không chia hết cho 3) | kết quả = 1 | tham chiếu = 1 | sai số = 0 (ngưỡng 0) | Báo lỗi: Simpson 3/8 cần số đoạn N chia hết cho 3 (hiện N = 4).
