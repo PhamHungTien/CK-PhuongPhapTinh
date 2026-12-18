@@ -1,0 +1,10 @@
+# MATLAB
+*.asv
+*.autosave
+*.mex*
+slprj/
+*.mlapp.backup
+# Ảnh do kiemthu/XuatHinhMinhHoa.m sinh ra (chạy lại để tạo)
+kiemthu/hinh/
+# macOS
+.DS_Store
