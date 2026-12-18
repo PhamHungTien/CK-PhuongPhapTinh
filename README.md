@@ -54,4 +54,4 @@ XuatHinhMinhHoa  % lưu ảnh từng tab vào kiemthu/hinh
 
 - Nhánh `main` luôn chạy được; mỗi người làm trên nhánh riêng theo tab được phân công (`tab-nghiem`, `tab-noisuy-hoiquy`, `tab-daoham-tichphan`).
 - Mỗi hàm phương pháp nằm trong một file riêng ở `ham/`, nên các thành viên ít khi sửa chung một file.
-- Trước khi gộp vào `main`: chạy `KiemThu` và mở app kiểm tra tab của mình, rồi tạo Pull Request để thành viên khác xem lại.
+- Trước khi gộp vào `main`: chạy `KiemThu` và mở app kiểm tra tab của mình, rồi nhờ một thành viên khác xem lại thay đổi trước khi gộp.
